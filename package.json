@@ -1,0 +1,11 @@
+{
+  "name": "nano-health-dashboard",
+  "version": "1.0.0",
+  "description": "Zero-dependency fleet health aggregator and live HTML/JSON status dashboard for nano-* microservices",
+  "main": "src/dashboard.js",
+  "bin": { "nano-dashboard": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["dashboard", "healthcheck", "observability", "monitoring", "fleet", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
