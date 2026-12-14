@@ -4,7 +4,7 @@ const https = require("node:https");
 const HOST = "http://127.0.0.1:";
 const DEFAULT_SERVICES = [
   { name: "nano-pulse-monitor", url: HOST + "3000/health" },
-  { name: "nano-uptime-probe", url: HOST + "8070/health" },
+  { name: "nano-uptime-probe", url: HOST + "8070/sla" },
   { name: "nano-chaos-proxy", url: HOST + "8080/_chaos/stats" },
   { name: "nano-webhook-relay", url: HOST + "8090/health" },
   { name: "nano-rate-limit", url: HOST + "8100/_ratelimit/stats" },
